@@ -1,0 +1,100 @@
+{"pred": "9", "gold": "9 (apples)", "raw": "There are 7 red apples and 2 green apples in the basket. The total number of apples is 7 + 2 = 9. The answer is 9.", "idx": 0}
+{"pred": "15", "gold": "15 (balls)", "raw": "Marin has 9 balls. Ellen has 6 more than Marin, so Ellen has 9 + 6 = 15 balls. The answer is 15.", "idx": 1}
+{"pred": "16", "gold": "16 (oranges)", "raw": "Janet has 9 oranges and Sharon has 7 oranges. Together, they have 9 + 7 = 16 oranges. The answer is 16.", "idx": 2}
+{"pred": "6", "gold": "6 (balloons)", "raw": "Allan brought 2 balloons and Jake brought 4 balloons. Together, they have 2 + 4 = 6 balloons. The answer is 6.", "idx": 3}
+{"pred": "14", "gold": "14 (apples)", "raw": "Jackie has 9 apples. Adam has 5 more than Jackie. So Adam has 9 + 5 = 14 apples. The answer is 14.", "idx": 4}
+{"pred": "11", "gold": "11 (apples)", "raw": "Marin has 9 apples and Donald has 2 apples. Together, they have 9 + 2 = 11 apples. The answer is 11.", "idx": 9}
+{"pred": "8", "gold": "8 (cups)", "raw": "Sandra took 6 cups of coffee and Marcie took 2 cups. Together, they took 6 + 2 = 8 cups of coffee. The answer is 8.", "idx": 6}
+{"pred": "18", "gold": "18 (plums)", "raw": "There are 14 red plums and 4 green plums in the basket. The total number of plums is 14 + 4 = 18. The answer is 18.", "idx": 8}
+{"pred": "11", "gold": "11 (plums)", "raw": "Paul has 7 plums. Brian has 4 more plums than Paul. So Brian has 7 + 4 = 11 plums. The answer is 11.", "idx": 5}
+{"pred": "4", "gold": "4 (plums)", "raw": "There were 17 plums initially. Now there are 21 plums. The difference is 21 - 17 = 4 plums. So, 4 plums were added to the basket. The answer is 4.", "idx": 7}
+{"pred": "8", "gold": "8 (oranges)", "raw": "There are now 3 oranges in the basket. 5 were taken out. So originally there were 3 + 5 = 8 oranges in the basket. The answer is 8.", "idx": 15}
+{"pred": "24", "gold": "24 (apples)", "raw": "There are 46 apples in total. 22 are red, so the rest are green. The number of green apples is 46 - 22 = 24. The answer is 24.", "idx": 10}
+{"pred": "2", "gold": "2 (balls)", "raw": "There were 8 balls initially. Now there are 6 balls. The number of balls removed is 8 - 6 = 2. The answer is 2.", "idx": 14}
+{"pred": "19", "gold": "19 (peaches)", "raw": "There are 5 red peaches and 14 green peaches. The total number of peaches is 5 + 14 = 19. The answer is 19.", "idx": 11}
+{"pred": "7", "gold": "7 (peaches)", "raw": "Steven has 13 peaches. Jake has 6 fewer peaches than Steven. So Jake has 13 - 6 = 7 peaches. The answer is 7.", "idx": 16}
+{"pred": "3", "gold": "3 (apples)", "raw": "David has zero fewer apples than Marin, which means David has the same number of apples as Marin. Marin has 3 apples, so David also has 3 apples. The answer is 3.", "idx": 17}
+{"pred": "3", "gold": "3 (birds)", "raw": "There are 4 birds on the branch. 1 flies away. So, 4 - 1 = 3 birds are left. The answer is 3.", "idx": 23}
+{"pred": "7", "gold": "7 (balls)", "raw": "Audrey has 41 balls. Jake has 34 fewer balls than Audrey. So Jake has 41 - 34 = 7 balls. The answer is 7.", "idx": 18}
+{"pred": "6", "gold": "6 (birds)", "raw": "There were 2 birds on the fence. 4 more birds came to join them. Now there are 2 + 4 = 6 birds on the fence. The answer is 6.", "idx": 20}
+{"pred": "4", "gold": "4 (crickets)", "raw": "You have 7 crickets. You want to have 11 crickets. So you need 11 - 7 = 4 more crickets. The answer is 4.", "idx": 22}
+{"pred": "2", "gold": "2 (pigeons)", "raw": "There was 1 pigeon eating breadcrumbs. Another pigeon came, so now there are 1 + 1 = 2 pigeons eating breadcrumbs. The answer is 2.", "idx": 25}
+{"pred": "1", "gold": "1 (beavers)", "raw": "There were 2 beavers working on their home. 1 went for a swim, so 2 - 1 = 1 beaver is still working. The answer is 1.", "idx": 27}
+{"pred": "0", "gold": "0 (marbles)", "raw": "There are 2 marbles in the basket initially. 2 marbles are taken out. So, 2 - 2 = 0 marbles are left in the basket. The answer is 0.", "idx": 13}
+{"pred": "45", "gold": "45 (peaches)", "raw": "There are 20 peaches in the basket. 25 more peaches are added. Now there are 20 + 25 = 45 peaches in the basket. The answer is 45.", "idx": 12}
+{"pred": "3", "gold": "3 (toucans)", "raw": "There are 2 toucans on the tree limb. 1 more toucan joins them. Now there are 2 + 1 = 3 toucans. The answer is 3.", "idx": 28}
+{"pred": "5", "gold": "5 (owls)", "raw": "There were 3 owls on the fence. 2 more owls joined them. Now there are 3 + 2 = 5 owls on the fence. The answer is 5.", "idx": 26}
+{"pred": "18", "gold": "18 (marshmallows)", "raw": "She used 8 large marshmallows and 10 mini marshmallows. In total, she used 8 + 10 = 18 marshmallows. The answer is 18.", "idx": 34}
+{"pred": "5", "gold": "5 (cookies)", "raw": "You started with 7 cookies. You ate 2, so you have 7 - 2 = 5 cookies left. The answer is 5.", "idx": 21}
+{"pred": "38", "gold": "38 (cents)", "raw": "The yoyo costs 24 cents and the whistle costs 14 cents. So, she spent 24 + 14 = 38 cents in total. The answer is 38.", "idx": 33}
+{"pred": "1", "gold": "1 (raccoons)", "raw": "There are 3 raccoons playing in the woods. 2 go home. So, 3 - 2 = 1 raccoon is left in the woods. The answer is 1.", "idx": 24}
+{"pred": "12", "gold": "12 (oranges)", "raw": "Brian has zero fewer oranges than Marcie, which means Brian has the same number of oranges as Marcie. Marcie has 12 oranges, so Brian also has 12 oranges. The answer is 12.", "idx": 19}
+{"pred": "55", "gold": "55 (muffins)", "raw": "Mrs. Brier's class bakes 18 muffins, Mrs. MacAdams's class bakes 20 muffins, and Mrs. Flannery's class bakes 17 muffins. In total, they bake 18 + 20 + 17 = 55 muffins. The answer is 55.", "idx": 32}
+{"pred": "15", "gold": "15 (books)", "raw": "Mrs. Hilt reads 5 books each day. Over 3 days, she reads 5 * 3 = 15 books. The answer is 15.", "idx": 37}
+{"pred": "45", "gold": "45 (cents)", "raw": "A quarter is worth $0.25, a dime is worth $0.10, and a nickel is worth $0.05. She found 1 quarter, 1 dime, and 2 nickels, so the total is 0.25 + 0.10 + (2 * 0.05) = 0.25 + 0.10 + 0.10 = 0.45. The answer is 45.", "idx": 31}
+{"pred": "12", "gold": "12 (inches of snow)", "raw": "Mrs. Hilt's house had 29 inches of snow. Brecknock Elementary School had 17 inches. The difference is 29 - 17 = 12 inches. The answer is 12.", "idx": 35}
+{"pred": "6", "gold": "6 (flowers)", "raw": "There are 3 bugs. Each bug ate 2 flowers. So, the total number of flowers eaten is 3 * 2 = 6. The answer is 6.", "idx": 39}
+{"pred": "7", "gold": "7 (friends)", "raw": "Mrs. Hilt has 15 friends. She can only take 8 of them to the movies. The number of friends who can't go is 15 - 8 = 7. The answer is 7.", "idx": 40}
+{"pred": "5", "gold": "5 (dollars)", "raw": "Mrs. Hilt starts with $10. She spends $3 on a toy truck and $2 on a pencil case, so she spends $3 + $2 = $5 in total. She now has $10 - $5 = $5 left. The answer is 5.", "idx": 36}
+{"pred": "4", "gold": "4 (cents)", "raw": "Mrs. Hilt had 15 cents. She spent 11 cents on a pencil. So she has 15 - 11 = 4 cents left. The answer is 4.", "idx": 43}
+{"pred": "10", "gold": "10 (cents)", "raw": "The caramel apple cost 25 cents and the ice cream cone cost 15 cents. The difference is 25 - 15 = 10 cents. The apple cost 10 cents more. The answer is 10.", "idx": 45}
+{"pred": "12", "gold": "12 (miles)", "raw": "Mrs. Hilt ran 3 miles on Monday, 2 miles on Wednesday, and 7 miles on Friday. The total miles she ran is 3 + 2 + 7 = 12 miles. The answer is 12.", "idx": 41}
+{"pred": "6", "gold": "6 (pages)", "raw": "Mrs. Hilt picked up a book with 17 pages. She read 11 pages. The number of pages left to read is 17 - 11 = 6 pages. The answer is 6.", "idx": 42}
+{"pred": "15", "gold": "15 (apples)", "raw": "Mrs. Hilt ate 5 apples each hour. After 3 hours, she ate 5 * 3 = 15 apples. The answer is 15.", "idx": 48}
+{"pred": "16", "gold": "16 (slices)", "raw": "Mrs. Hilt bought 2 pizzas. Each pizza had 8 slices. So, the total number of slices is 2 * 8 = 16. The answer is 16.", "idx": 46}
+{"pred": "14", "gold": "14 (books)", "raw": "Mrs. Hilt reads 2 books per day. There are 7 days in a week. So she read 2 * 7 = 14 books in one week. The answer is 14.", "idx": 47}
+{"pred": "12", "gold": "12 (legs)", "raw": "Dogs have 4 legs each and chickens have 2 legs each. Mrs. Hilt saw 2 dogs, so 2 * 4 = 8 dog legs. She saw 2 chickens, so 2 * 2 = 4 chicken legs. In total, she saw 8 + 4 = 12 animal legs. The answer is 12.", "idx": 38}
+{"pred": "6", "gold": "6 (friends)", "raw": "Mrs. Hilt met 15 friends. 9 of them were carrying pears. The rest must be carrying oranges. So, the number of friends carrying oranges is 15 - 9 = 6. The answer is 6.", "idx": 44}
+{"pred": "18", "gold": "18 (pieces)", "raw": "Mrs. Hilt gave 2 pieces of candy to each of the 9 students. So, the total number of pieces she gave away is 2 * 9 = 18. The answer is 18.", "idx": 49}
+{"pred": "11", "gold": "11 (balloons)", "raw": "She blew up 6 balloons in the morning and 5 balloons in the afternoon. So, the total number of balloons is 6 + 5 = 11. The answer is 11.", "idx": 50}
+{"pred": "7", "gold": "7 (gold stars)", "raw": "Shelby earned 4 gold stars yesterday. Today she earned 3 more. So in total she earned 4 + 3 = 7 gold stars. The answer is 7.", "idx": 51}
+{"pred": "13", "gold": "13 (pennies)", "raw": "Mrs. Hilt has 2 pennies (2 * 1 = 2 cents), 2 dimes (2 * 10 = 20 cents), and 2 nickels (2 * 5 = 10 cents), so she has 2 + 20 + 10 = 32 cents. Jacob has 4 pennies (4 * 1 = 4 cents), 1 nickel (1 * 5 = 5 cents), and 1 dime (1 * 10 = 10 cents), so he has 4 + 5 + 10 = 19 cents. Mrs. Hilt has 32 - 19 = 13 cents more than Jacob. The answer is 13.", "idx": 30}
+{"pred": "7", "gold": "7 (bracelets)", "raw": "Millie had 9 bracelets. She lost 2, so she has 9 - 2 = 7 bracelets left. The answer is 7.", "idx": 53}
+{"pred": "32", "gold": "Mrs. Hilt", "raw": "Mrs. Hilt has 2 pennies (2 * $0.01 = $0.02), 2 dimes (2 * $0.10 = $0.20), and 2 nickels (2 * $0.05 = $0.10), so she has $0.02 + $0.20 + $0.10 = $0.32. Jacob has 4 pennies ($0.04), 1 nickel ($0.05), and 1 dime ($0.10), so he has $0.04 + $0.05 + $0.10 = $0.19. Mrs. Hilt has more money. The answer is 32.", "idx": 29}
+{"pred": "7", "gold": "7 (math problems)", "raw": "Sammy has 9 math problems in total. He has finished 2 of them. So, he has 9 - 2 = 7 problems left. The answer is 7.", "idx": 54}
+{"pred": "18", "gold": "18 (pieces)", "raw": "The Litter Patrol picked up 10 glass bottles and 8 aluminum cans. Altogether, they picked up 10 + 8 = 18 pieces of litter. The answer is 18.", "idx": 52}
+{"pred": "28", "gold": "28 (packs)", "raw": "Lucy bought 12 packs of cookies and 16 packs of noodles. In total, she bought 12 + 16 = 28 packs of groceries. The answer is 28.", "idx": 57}
+{"pred": "7", "gold": "7 (students)", "raw": "There were 10 students on the bus. At the first stop, 3 got off. So, 10 - 3 = 7 students are left on the bus. The answer is 7.", "idx": 55}
+{"pred": "22", "gold": "22 (fish)", "raw": "Roden bought 15 gold fish and 7 blue fish. The total number of fish he bought is 15 + 7 = 22. The answer is 22.", "idx": 58}
+{"pred": "5", "gold": "5 (ducks)", "raw": "There were 8 ducks initially. 3 ducks flew away. So, 8 - 3 = 5 ducks are still swimming in the pond. The answer is 5.", "idx": 56}
+{"pred": "38", "gold": "38 (pages)", "raw": "Yesterday I read 21 pages. Today I read 17 pages. The total number of pages I read is 21 + 17 = 38. The answer is 38.", "idx": 59}
+{"pred": "62", "gold": "62 (candies)", "raw": "Linda has 34 candies and Chloe has 28. Together, they have 34 + 28 = 62 candies. The answer is 62.", "idx": 61}
+{"pred": "46", "gold": "46 (fowls)", "raw": "Jose has 28 chickens and 18 ducks. The total number of fowls is 28 + 18 = 46. The answer is 46.", "idx": 62}
+{"pred": "113", "gold": "113 (popsicle sticks)", "raw": "Gino has 63 popsicle sticks and I have 50. The total is 63 + 50 = 113 popsicle sticks. The answer is 113.", "idx": 63}
+{"pred": "616", "gold": "616 (shells)", "raw": "Lino picked up 292 shells in the morning and 324 shells in the afternoon. The total number of shells he picked up is 292 + 324 = 616. The answer is 616.", "idx": 64}
+{"pred": "929", "gold": "929 (pupils)", "raw": "There are 542 girls and 387 boys. The total number of pupils is 542 + 387 = 929. The answer is 929.", "idx": 60}
+{"pred": "20", "gold": "20 (birds)", "raw": "There are 12 birds on the fence. 8 more birds land. Now there are 12 + 8 = 20 birds. The answer is 20.", "idx": 67}
+{"pred": "803", "gold": "803 (people)", "raw": "There were 105 parents and 698 pupils. The total number of people present is 105 + 698 = 803. The answer is 803.", "idx": 65}
+{"pred": "33", "gold": "33 (ducks)", "raw": "There are 13 ducks initially. 20 more ducks join them. Now there are 13 + 20 = 33 ducks swimming in the lake. The answer is 33.", "idx": 69}
+{"pred": "700", "gold": "700 (reading materials)", "raw": "Marie sold 425 magazines and 275 newspapers. The total number of reading materials is 425 + 275 = 700. The answer is 700.", "idx": 66}
+{"pred": "40", "gold": "40 (dogs)", "raw": "There are 30 dogs barking initially. 10 more dogs start to bark. Now there are 30 + 10 = 40 dogs barking. The answer is 40.", "idx": 70}
+{"pred": "32", "gold": "32 (pet fish)", "raw": "Sandy had 26 pet fish. She bought 6 more. Now she has 26 + 6 = 32 pet fish. The answer is 32.", "idx": 72}
+{"pred": "43", "gold": "43 (pieces)", "raw": "Bobby ate 26 pieces of candy first. Then he ate 17 more. So in total he ate 26 + 17 = 43 pieces of candy. The answer is 43.", "idx": 71}
+{"pred": "77", "gold": "77 (books)", "raw": "The class first got 54 books. Then they got 23 more. So in total they got 54 + 23 = 77 books. The answer is 77.", "idx": 74}
+{"pred": "60", "gold": "60 (balloons)", "raw": "The clown blew up 47 balloons first. Then he blew up 13 more. So, he has 47 + 13 = 60 balloons now. The answer is 60.", "idx": 73}
+{"pred": "35", "gold": "35 (boys)", "raw": "There were 22 boys who went down the slide. Then 13 more boys went down. So in total, 22 + 13 = 35 boys went down the slide. The answer is 35.", "idx": 68}
+{"pred": "20", "gold": "20 (years old)", "raw": "Molly started with 14 candles on her cake. She got 6 more, so now she has 14 + 6 = 20 candles. The number of candles represents her age, so Molly is now 20 years old. The answer is 20.", "idx": 77}
+{"pred": "31", "gold": "31 (cats)", "raw": "Mrs. Sheridan has 17 cats. Mr. Sheridan gave her 14 more. So now she has 17 + 14 = 31 cats. The answer is 31.", "idx": 85}
+{"pred": "9", "gold": "Yes", "raw": "Tessa has 4 apples. Anita gave her 5 more, so now she has 4 + 5 = 9 apples. She needs 10 apples to make a pie, but she only has 9. The answer is 9.", "idx": 75}
+{"pred": "69", "gold": "69 (fish)", "raw": "Mrs. Sheridan has 22 fish. Her sister gave her 47 more. Now she has 22 + 47 = 69 fish. The answer is 69.", "idx": 86}
+{"pred": "19", "gold": "19 (kids)", "raw": "Julia played with 12 kids on Monday and 7 kids on Tuesday. The total number of kids she played with is 12 + 7 = 19. The answer is 19.", "idx": 76}
+{"pred": "22", "gold": "22 (cubes)", "raw": "Isabella's hair is 18 cubes long. It grows 4 more inches. Assuming the units are consistent, we add 18 + 4 = 22. The answer is 22.", "idx": 84}
+{"pred": "24", "gold": "24 (cubes)", "raw": "One pencil is 12 cubes long. The other pencil is also 12 cubes long. Together, they are 12 + 12 = 24 cubes long. The answer is 24.", "idx": 82}
+{"pred": "17", "gold": "17 (pounds)", "raw": "Jovana initially had 5 pounds of shells. She adds 12 more pounds. So, she now has 5 + 12 = 17 pounds of shells. The answer is 17.", "idx": 80}
+{"pred": "37", "gold": "37 (carrot sticks)", "raw": "James ate 22 carrot sticks before dinner. He ate 15 more after dinner. So in total he ate 22 + 15 = 37 carrot sticks. The answer is 37.", "idx": 78}
+{"pred": "37", "gold": "37 (pounds)", "raw": "Jovana starts with 5 pounds of shells. Her first friend adds 15 pounds, so now she has 5 + 15 = 20 pounds. The second friend adds 17 pounds, so now she has 20 + 17 = 37 pounds. The answer is 37.", "idx": 81}
+{"pred": "36", "gold": "36 (cubes)", "raw": "Isabella's hair is 18 cubes long. The extensions double her length, so now she has 18 * 2 = 36 cubes of hair. The answer is 36.", "idx": 83}
+{"pred": "6", "gold": "6 (biscuits)", "raw": "Mrs. Heine has 2 dogs. She wants to buy 3 heart biscuits for each dog. So she needs 2 * 3 = 6 biscuits. The answer is 6.", "idx": 87}
+{"pred": "31", "gold": "31 (fish)", "raw": "Michael now has 49 fish. Ben gave him 18 fish. So before receiving the fish from Ben, Michael had 49 - 18 = 31 fish. The answer is 31.", "idx": 90}
+{"pred": "79", "gold": "79 (marbles)", "raw": "Cade had 87 marbles. He gave 8 to Dylan. So he has 87 - 8 = 79 marbles left. The answer is 79.", "idx": 89}
+{"pred": "21", "gold": "21 (cents)", "raw": "Charles found 6 pennies, which is 6 * $0.01 = $0.06. He had 3 nickels, which is 3 * $0.05 = $0.15. In total, he has $0.06 + $0.15 = $0.21. The answer is 21.", "idx": 79}
+{"pred": "14", "gold": "14 (meatballs)", "raw": "Hayley had 25 meatballs initially. Now she has 11. The difference is the number of meatballs Kirsten stole. So, 25 - 11 = 14 meatballs were stolen. The answer is 14.", "idx": 92}
+{"pred": "6", "gold": "6 (inches)", "raw": "Isabella's hair was 18 inches long. By the end of the year, it was 24 inches long. The amount of hair she grew is 24 - 18 = 6 inches. The answer is 6.", "idx": 94}
+{"pred": "17", "gold": "17 (inches)", "raw": "Isha's pencil was originally 31 inches long. After sharpening, it is 14 inches long. The amount she sharpened off is 31 - 14 = 17 inches. The answer is 17.", "idx": 96}
+{"pred": "12", "gold": "12 (items)", "raw": "Mrs. Heine has 2 dogs. Each dog gets 5 heart biscuits, so she needs 2 * 5 = 10 biscuits. Each dog also gets a set of puppy boots, so she buys 2 * 1 = 2 sets of boots. In total, she buys 10 + 2 = 12 items. The answer is 12.", "idx": 88}
+{"pred": "66", "gold": "66 (noodles)", "raw": "Daniel gave away 12 noodles and now has 54 left. To find how many he had originally, we add back the noodles he gave away: 54 + 12 = 66 noodles. The answer is 66.", "idx": 91}
+{"pred": "22", "gold": "22 (Valentines)", "raw": "Mrs. Wong had 30 Valentines. She gave 8 to her children. So she has 30 - 8 = 22 Valentines left. The answer is 22.", "idx": 99}
+{"pred": "9", "gold": "9 (inches)", "raw": "Isabella's hair was 18 inches long. After the haircut, it is 9 inches long. The amount of hair cut off is 18 - 9 = 9 inches. The answer is 9.", "idx": 93}
+{"pred": "18", "gold": "18 (inches)", "raw": "Isha's pencil is initially 22 inches long. She sharpens off 2 inches on Monday, so it becomes 22 - 2 = 20 inches. Then she sharpens 2 more inches on Tuesday, so it becomes 20 - 2 = 18 inches. The answer is 18.", "idx": 97}
+{"pred": "23", "gold": "23 (pounds)", "raw": "Jovana started with 5 pounds of shells. After adding more, she has 28 pounds. The amount she added is 28 - 5 = 23 pounds. The answer is 23.", "idx": 95}
+{"pred": "32", "gold": "32 (cats)", "raw": "Mrs. Sheridan has 11 cats. She wants to have 43 cats. The difference is 43 - 11 = 32 cats. She needs 32 more cats. The answer is 32.", "idx": 98}

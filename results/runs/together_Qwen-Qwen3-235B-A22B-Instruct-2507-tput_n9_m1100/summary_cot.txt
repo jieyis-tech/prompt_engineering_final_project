@@ -1,0 +1,35 @@
+
+======================================================================
+  Results summary (model=Qwen/Qwen3-235B-A22B-Instruct-2507-tput, total_planned=1100, method=cot)
+======================================================================
+  Subset               Planned  Run      Correct  Accuracy
+----------------------------------------------------------------------
+  gsm8k                100    100    97     97.00%
+  svamp                100    100    98     98.00%
+  multiarith           100    100    100    100.00%
+  addsub               100    100    93     93.00%
+  singleop             100    100    100    100.00%
+  singleq              100    100    100    100.00%
+  asdiv                100    100    98     98.00%
+  commonsense_qa       100    100    89     89.00%
+  strategyqa           100    100    83     83.00%
+  arc_challenge        100    100    96     96.00%
+  arc_easy             100    100    96     96.00%
+----------------------------------------------------------------------
+  (Total)              1100     1100     1050     95.45%
+======================================================================
+
+  [Paper-style Table 2] Arithmetic reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | AddSub | MultiArith | ASDiv | SVAMP | GSM8K
+  --- | --- | --- | --- | --- | ---
+  Qwen3-235B-A22B-Instruct-2507-tput cot | 93.0 | 100.0 | 98.0 | 98.0 | 97.0
+
+  [Paper-style Table 3] Commonsense reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | CSQA | StrategyQA | ARC-e | ARC-c
+  --- | --- | --- | --- | ---
+  Qwen3-235B-A22B-Instruct-2507-tput cot | 89.0 | 83.0 | 96.0 | 96.0
+
+======================================================================
+  Run directory: results\runs\together_Qwen-Qwen3-235B-A22B-Instruct-2507-tput_n9_m1100

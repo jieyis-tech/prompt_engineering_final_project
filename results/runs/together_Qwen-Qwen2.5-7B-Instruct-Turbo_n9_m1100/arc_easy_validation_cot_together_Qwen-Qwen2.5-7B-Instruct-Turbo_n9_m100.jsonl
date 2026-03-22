@@ -1,0 +1,100 @@
+{"pred": "a", "gold": "A", "raw": "Cellular telephones were developed more recently compared to television, refrigerator, and airplane. The answer is (a).", "idx": 0}
+{"pred": "c", "gold": "C", "raw": "To determine if algae are producers, the student should ask if algae use sunlight to make food. The answer is (c).", "idx": 1}
+{"pred": "c", "gold": "C", "raw": "The Pacific Plate is surrounded by many tectonic boundaries, leading to a high concentration of volcanoes. The answer is (c).", "idx": 18}
+{"pred": "b", "gold": "B", "raw": "Evaporation is the process that draws water back up into the air after it has been deposited by rainfall. The answer is (b).", "idx": 20}
+{"pred": "a", "gold": "1", "raw": "These are examples of how organisms obtain energy. The answer is (a).", "idx": 8}
+{"pred": "a", "gold": "A", "raw": "Wet sand is a mixture of sand particles and water. The answer is (a).", "idx": 23}
+{"pred": "b", "gold": "B", "raw": "Optical tools such as microscopes allow us to observe materials in greater detail. The answer is (b).", "idx": 24}
+{"pred": "c", "gold": "C", "raw": "Feathers and wings are unique traits to birds and distinguish them from other vertebrates. The answer is (c).", "idx": 7}
+{"pred": "a", "gold": "A", "raw": "Convection is the process by which heat is transferred through a fluid by the movement of a current. In the pool, warmer water near the surface moves down, while cooler water from the bottom rises, creating a temperature difference. The answer is (a).", "idx": 22}
+{"pred": "a", "gold": "A", "raw": "A tally chart is the most efficient way to count and record the number of cars passing by. The answer is (a).", "idx": 25}
+{"pred": "d", "gold": "D", "raw": "Wave action is the primary contributor to beach erosion as it constantly moves sand and other materials. The answer is (d).", "idx": 28}
+{"pred": "c", "gold": "C", "raw": "The law of conservation of mass states that mass cannot be created or destroyed in a chemical reaction, only transformed from one form to another. The total mass before and after the reaction remains the same, which is 10 g. The answer is (c).", "idx": 5}
+{"pred": "a", "gold": "A", "raw": "A line graph would best display the changes in temperature over a 24 hour period as it can show trends and fluctuations clearly. The answer is (a).", "idx": 29}
+{"pred": "a", "gold": "A", "raw": "Earth's tilt on its axis causes different parts of the planet to receive varying amounts of sunlight, leading to opposite seasons in the Northern and Southern Hemispheres. The answer is (a).", "idx": 27}
+{"pred": "c", "gold": "C", "raw": "After graphing data, the next step is to analyze the graph to interpret the data. The answer is (c).", "idx": 32}
+{"pred": "b", "gold": "B", "raw": "Ultraviolet radiation is the form of solar radiation that causes sunburn. The answer is (b).", "idx": 17}
+{"pred": "a", "gold": "A", "raw": "Chromosomes contain genes that determine the traits passed to offspring. The answer is (a).", "idx": 30}
+{"pred": "d", "gold": "D", "raw": "Blue jays planting acorns in new environments increases the chances of oak trees growing in diverse locations, which benefits the oak trees. The answer is (d).", "idx": 31}
+{"pred": "a", "gold": "A", "raw": "Plant cells contain chloroplasts, which are not found in animal cells. The answer is (a).", "idx": 33}
+{"pred": "d", "gold": "D", "raw": "Cell phones were developed to allow communication in various locations, not just when away from home. The answer is (d).", "idx": 35}
+{"pred": "a", "gold": "A", "raw": "The changing appearances of the nighttime sky and eclipses of the Moon provide evidence of Earth's spherical shape due to how the Moon blocks different parts of the Sun's light. The answer is (a).", "idx": 38}
+{"pred": "c", "gold": "A", "raw": "Prokaryotic DNA is circular and not enclosed in a nucleus, unlike eukaryotic DNA which is linear and found within a nucleus. This makes the presence of phosphates not the primary difference. The answer is (c).", "idx": 37}
+{"pred": "b", "gold": "B", "raw": "The magnetic field of Earth, when influenced by the magnetized needle, caused it to align with Earth's magnetic field, pointing north. The answer is (b).", "idx": 56}
+{"pred": "b", "gold": "B", "raw": "Glacial activity indicates changes in climate, as it requires colder temperatures. The answer is (b).", "idx": 39}
+{"pred": "a", "gold": "A", "raw": "The Orion Nebula is a region of active star formation, so Jenna's report likely focused on young stars. The answer is (a).", "idx": 52}
+{"pred": "d", "gold": "D", "raw": "Genetic mutations can cause offspring to have traits different from their parents. The answer is (d).", "idx": 60}
+{"pred": "c", "gold": "C", "raw": "Fertilizer runoff from the farm can lead to an increase in nutrients like nitrogen and phosphorus, which promote algae growth. The answer is (c).", "idx": 51}
+{"pred": "a", "gold": "A", "raw": "A ruler is used to measure length, and a balance is used to measure mass. The answer is (a).", "idx": 48}
+{"pred": "d", "gold": "D", "raw": "Freezing and thawing can cause rocks to crack due to the expansion and contraction of water in cracks. The answer is (d).", "idx": 58}
+{"pred": "a", "gold": "A", "raw": "Chloroplasts are responsible for producing sugar through the process of photosynthesis in the presence of sunlight. The answer is (a).", "idx": 14}
+{"pred": "a", "gold": "A", "raw": "Clouds are most responsible for reflecting incoming solar heat back to space through a process called albedo. The answer is (a).", "idx": 61}
+{"pred": "c", "gold": "C", "raw": "The variety with thorns disappeared as the plants without thorns were more likely to survive and reproduce in the environment, leading to a change in the plant population. This process is most likely natural selection. The answer is (c).", "idx": 57}
+{"pred": "b", "gold": "2", "raw": "A pedigree chart is used to trace genetic inheritance by showing the occurrence and transmission of a trait through family generations. The answer is (b).", "idx": 63}
+{"pred": "d", "gold": "D", "raw": "Producing the medication could lead to a decrease in the plant population, which is a food source for rainforest wildlife. The answer is (d).", "idx": 65}
+{"pred": "b", "gold": "B", "raw": "Granite forms from cooling magma, which is a process associated with igneous rocks. The answer is (b).", "idx": 66}
+{"pred": "b", "gold": "B", "raw": "Seismic waves travel uniformly outward from the wave source, allowing scientists to triangulate and locate the earthquake's epicenter. The answer is (b).", "idx": 67}
+{"pred": "c", "gold": "C", "raw": "The number of cell types in an organism indicates whether it is unicellular (one cell type) or multicellular (multiple cell types). The answer is (c).", "idx": 69}
+{"pred": "a", "gold": "A", "raw": "Animals that hatch from eggs, use gills as larvae, and live on land as adults are classified as amphibians. The answer is (a).", "idx": 75}
+{"pred": "c", "gold": "C", "raw": "Yeast cells produce bubbles of carbon dioxide when they respire in the presence of glucose. The answer is (c).", "idx": 72}
+{"pred": "d", "gold": "D", "raw": "The erosion rate over a week-long flood would be best measured and shown in days, as it provides a clear timeframe for the observation period. The answer is (d).", "idx": 73}
+{"pred": "b", "gold": "B", "raw": "When two continental plates collide, they can form a tall mountain chain. The answer is (b).", "idx": 77}
+{"pred": "c", "gold": "C", "raw": "For water to form, the atoms must bond together. The answer is (c).", "idx": 93}
+{"pred": "b", "gold": "B", "raw": "Bones make up most of a human skeleton. The answer is (b).", "idx": 94}
+{"pred": "d", "gold": "D", "raw": "Visible traits depend on the dominant and recessive forms of genes from each parent. The answer is (d).", "idx": 49}
+{"pred": "b", "gold": "B", "raw": "Foam blocks provide the best insulation due to their low thermal conductivity. The answer is (b).", "idx": 90}
+{"pred": "d", "gold": "D", "raw": "Comets are known for having elliptical orbits and are composed mainly of ice. The answer is (d).", "idx": 96}
+{"pred": "c", "gold": "B", "raw": "Physical weathering involves the breakdown of rock without changing its chemical composition. Erosion, acid rain, and oxidation can alter the rock's composition, but hydrolysis can break down rocks through chemical reactions. The answer is (c).", "idx": 88}
+{"pred": "b", "gold": "B", "raw": "Discovering new species can contribute to scientific knowledge. The red algae may help scientists better understand local food webs. The answer is (b).", "idx": 99}
+{"pred": "c", "gold": "C", "raw": "A bar graph would best show the comparison of the number of butterflies visiting each type of bush. The answer is (c).", "idx": 84}
+{"pred": "a", "gold": "A", "raw": "The nervous system coordinates muscle movements. The answer is (a).", "idx": 2}
+{"pred": "b", "gold": "B", "raw": "Ponds are generally smaller and shallower than lakes. The answer is (b).", "idx": 4}
+{"pred": "b", "gold": "B", "raw": "The gravitational pull of the Sun has the greatest effect on the orbits of the planets. The answer is (b).", "idx": 3}
+{"pred": "a", "gold": "A", "raw": "A barometer measures atmospheric pressure. The answer is (a).", "idx": 10}
+{"pred": "b", "gold": "B", "raw": "An anemometer measures wind speed. The answer is (b).", "idx": 12}
+{"pred": "d", "gold": "D", "raw": "The breeding of plants occurred first, as humans have been selectively breeding plants for thousands of years. The answer is (d).", "idx": 9}
+{"pred": "c", "gold": "C", "raw": "If the cilia are damaged, the bronchial tubes and lungs are most likely to become clogged due to the inability to clear dirt and mucus effectively. The answer is (c).", "idx": 6}
+{"pred": "a", "gold": "A", "raw": "Cellular respiration produces carbon dioxide as a byproduct. The answer is (a).", "idx": 11}
+{"pred": "b", "gold": "B", "raw": "Sulfur forms crystals when it freezes. The answer is (b).", "idx": 15}
+{"pred": "b", "gold": "B", "raw": "Using more than one squirrel would provide a more accurate average as it reduces the impact of individual differences. The answer is (b).", "idx": 26}
+{"pred": "d", "gold": "D", "raw": "Cytotoxic T lymphocytes are responsible for directly attacking and destroying infected cells during a cell-mediated immune response. The answer is (d).", "idx": 16}
+{"pred": "b", "gold": "B", "raw": "The most accurate measurement should be closest to the actual length of 15.0 m. The answer is (b).", "idx": 19}
+{"pred": "a", "gold": "A", "raw": "Cesium, as an alkali metal, forms compounds with a +1 charge. Therefore, CsCl, where cesium forms a +1 ion and chlorine forms a -1 ion, is a likely compound. The answer is (a).", "idx": 13}
+{"pred": "a", "gold": "A", "raw": "When a person speaks, sound waves produced are longitudinal and mechanical, but not transverse. The answer is (a).", "idx": 21}
+{"pred": "a", "gold": "A", "raw": "Volcanic activities and tectonic movements, which can include earthquakes, are the primary forces that form mountains. The answer is (a).", "idx": 34}
+{"pred": "d", "gold": "D", "raw": "Photosynthesis uses carbon from the air to produce glucose, which is food for plants. The answer is (d).", "idx": 36}
+{"pred": "b", "gold": "B", "raw": "An ice cube is in the solid state, as the water molecules are fixed in a rigid, three-dimensional structure. The answer is (b).", "idx": 41}
+{"pred": "c", "gold": "C", "raw": "The lymphatic system helps defend the body against disease and also maintains body fluid levels. The answer is (c).", "idx": 44}
+{"pred": "b", "gold": "B", "raw": "The embryo receives its food and nutrients from the mother through the placenta, so if the mother's diet is unhealthy, it can lead to malnutrition and harm the embryo's development. The answer is (b).", "idx": 40}
+{"pred": "d", "gold": "D", "raw": "The rock cycle can cause fossils to be destroyed through processes like erosion and metamorphism. The answer is (d).", "idx": 45}
+{"pred": "c", "gold": "C", "raw": "Island nations often rely on sea transportation for importing and exporting goods due to their geographical location. The answer is (c).", "idx": 42}
+{"pred": "c", "gold": "C", "raw": "Deserts have high daytime temperatures and limited water, making it the best match for a mouse that sleeps to avoid heat and gets water from seeds. The answer is (c).", "idx": 43}
+{"pred": "b", "gold": "B", "raw": "Heat from the Sun increases the temperature of the water, causing more evaporation. The answer is (b).", "idx": 46}
+{"pred": "a", "gold": "A", "raw": "Gravity acts on the soccer ball, pulling it down the hill. The answer is (a).", "idx": 47}
+{"pred": "a", "gold": "A", "raw": "Geotropism is a response to gravity, causing roots to grow downward and stems to grow upward. The answer is (a).", "idx": 50}
+{"pred": "d", "gold": "D", "raw": "Camouflaging is the adaptation where animals blend in with their environment to avoid being seen. The answer is (d).", "idx": 59}
+{"pred": "d", "gold": "D", "raw": "Ecological succession describes the process where one community of organisms is replaced by another. The answer is (d).", "idx": 54}
+{"pred": "a", "gold": "A", "raw": "Gold is known for being malleable, which means it can be hammered into very thin sheets without breaking. The answer is (a).", "idx": 62}
+{"pred": "d", "gold": "C", "raw": "The formula represents a reaction where X and ZY combine to form XZ and Y, indicating Y has changed into a new compound. The answer is (d).", "idx": 55}
+{"pred": "d", "gold": "D", "raw": "Writing the experiment in order is most important to ensure the steps are followed correctly. The answer is (d).", "idx": 68}
+{"pred": "b", "gold": "B", "raw": "During semiconservative replication, each strand serves as a template for a new complementary strand. For the sequence CCGCAT, the replicated sequence would be CCGCAT and its complement GGGTGA. The answer is (b).", "idx": 53}
+{"pred": "c", "gold": "C", "raw": "The gravitational force from the Sun pulls on the planets, causing them to revolve in a counterclockwise direction. The answer is (c).", "idx": 71}
+{"pred": "a", "gold": "A", "raw": "An atom with an atomic number of 20 has 20 protons, as the atomic number defines the number of protons in the nucleus. The answer is (a).", "idx": 64}
+{"pred": "d", "gold": "D", "raw": "Most of these acids, such as hydrochloric acid, are added into the stomach during digestion to help break down food chemically. The answer is (d).", "idx": 70}
+{"pred": "c", "gold": "C", "raw": "The immune system produces antibodies to fight bacteria, which is a key function of the immune response. The answer is (c).", "idx": 76}
+{"pred": "c", "gold": "C", "raw": "The independent variable is what the student changes to observe its effect, so in this case, it would be the soil nutrients. The answer is (c).", "idx": 74}
+{"pred": "a", "gold": "A", "raw": "Before large trees could grow, soil had to form to provide necessary nutrients. The answer is (a).", "idx": 78}
+{"pred": "c", "gold": "C", "raw": "Plants produce nectar to attract pollinators to flowers. The answer is (c).", "idx": 82}
+{"pred": "b", "gold": "B", "raw": "Electrons in an atom are located in orbitals, which are regions where electrons are most likely to be found. The answer is (b).", "idx": 85}
+{"pred": "b", "gold": "2", "raw": "Fossil fuels are non-renewable because they take millions of years to form and are depleted faster than they can be replenished. The answer is (b).", "idx": 86}
+{"pred": "b", "gold": "B", "raw": "Foreign bacteria can directly cause an ear infection. The answer is (b).", "idx": 79}
+{"pred": "b", "gold": "B", "raw": "The characteristic exclusive to chordates is a dorsal hollow nerve tube. The answer is (b).", "idx": 87}
+{"pred": "a", "gold": "A", "raw": "When light reaches an eyeglass lens, it changes direction due to the lens material, which is known as refraction. The answer is (a).", "idx": 83}
+{"pred": "c", "gold": "C", "raw": "Fossils of fish found on land indicate that the area was once underwater, as fish live in oceans. The answer is (c).", "idx": 80}
+{"pred": "c", "gold": "C", "raw": "A fish's fin is an example of a structural adaptation, as it helps the fish move and navigate in water. The answer is (c).", "idx": 81}
+{"pred": "d", "gold": "D", "raw": "Melting is the process where ice changes to water. The answer is (d).", "idx": 89}
+{"pred": "a", "gold": "A", "raw": "As water cools and forms ice, the molecules slow down and arrange into a fixed structure, moving farther apart. The answer is (a).", "idx": 95}
+{"pred": "a", "gold": "A", "raw": "The gravitational force decreases with the square of the distance. Since the Moon is much closer to Earth than the Sun, its gravitational attraction has a greater effect on Earth's tides. The answer is (a).", "idx": 91}
+{"pred": "c", "gold": "C", "raw": "Crossing over during meiosis involves the exchange of genetic material between homologous chromosomes, creating unique genetic combinations in the resulting germ cells. The answer is (c).", "idx": 97}
+{"pred": "a", "gold": "A", "raw": "Both wave energy and tidal energy are from natural, ongoing processes and can be harnessed repeatedly, making them both renewable. The answer is (a).", "idx": 98}
+{"pred": "b", "gold": "B", "raw": "Growing a group of tomato plants without fertilizer would provide a control group to compare the effects of Fertilizer 1 and Fertilizer 2. The answer is (b).", "idx": 92}

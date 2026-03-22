@@ -1,0 +1,35 @@
+
+======================================================================
+  Results summary (model=Qwen/Qwen2.5-7B-Instruct-Turbo, total_planned=1100, method=cot)
+======================================================================
+  Subset               Planned  Run      Correct  Accuracy
+----------------------------------------------------------------------
+  gsm8k                100    100    89     89.00%
+  svamp                100    100    94     94.00%
+  multiarith           100    100    100    100.00%
+  addsub               100    100    93     93.00%
+  singleop             100    100    100    100.00%
+  singleq              100    100    96     96.00%
+  asdiv                100    100    99     99.00%
+  commonsense_qa       100    100    87     87.00%
+  strategyqa           100    100    75     75.00%
+  arc_challenge        100    99     89     89.90% (INCOMPLETE 99/100)
+  arc_easy             100    100    94     94.00%
+----------------------------------------------------------------------
+  (Total)              1100     1099     1016     92.45%
+======================================================================
+
+  [Paper-style Table 2] Arithmetic reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | AddSub | MultiArith | ASDiv | SVAMP | GSM8K
+  --- | --- | --- | --- | --- | ---
+  Qwen2.5-7B-Instruct-Turbo cot | 93.0 | 100.0 | 99.0 | 94.0 | 89.0
+
+  [Paper-style Table 3] Commonsense reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | CSQA | StrategyQA | ARC-e | ARC-c
+  --- | --- | --- | --- | ---
+  Qwen2.5-7B-Instruct-Turbo cot | 87.0 | 75.0 | 94.0 | 89.9
+
+======================================================================
+  Run directory: results\runs\together_Qwen-Qwen2.5-7B-Instruct-Turbo_n9_m1100

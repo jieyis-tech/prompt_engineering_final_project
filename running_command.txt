@@ -1,0 +1,68 @@
+
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen2.5-7B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100
+
+ python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen2.5-7B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method cot
+
+  meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
+
+   python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method cot
+
+  python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100
+
+
+Qwen/Qwen3-235B-A22B-Instruct-2507-tput
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen3-235B-A22B-Instruct-2507-tput ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100
+  
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen3-235B-A22B-Instruct-2507-tput ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method cot
+
+
+# ── Direct (zero-shot, no CoT) control group ──────────────────────────────
+
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method direct
+
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen2.5-7B-Instruct-Turbo ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method direct
+
+python run_experiments.py --all_datasets ^
+  --provider together ^
+  --model Qwen/Qwen3-235B-A22B-Instruct-2507-tput ^
+  --total_max_examples 1100 ^
+  --min_per_dataset 100 ^
+  --method direct
+

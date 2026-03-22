@@ -1,0 +1,32 @@
+
+======================================================================
+  Combined Paper-style Tables (all runs, total_planned=1100)
+======================================================================
+
+  [Table 2] Arithmetic reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | AddSub | MultiArith | ASDiv | SVAMP | GSM8K
+  --- | --- | --- | --- | --- | ---
+  Meta-Llama-3.1-8B-Instruct-Turbo cot | 77.0 | 100.0 | 98.0 | 90.0 | 84.0
+  Meta-Llama-3.1-8B-Instruct-Turbo self-consistency | 75.0 | 100.0 | 98.0 | 96.0 | 86.0
+  moonshotai-Kimi-K2.5 cot | 69.5 | 100.0 | 100.0 | 98.2 | 98.1
+  moonshotai-Kimi-K2.5 self-consistency | 65.0 | 100.0 | 98.2 | 98.2 | 97.3
+  Qwen2.5-7B-Instruct-Turbo cot | 93.0 | 100.0 | 99.0 | 94.0 | 89.0
+  Qwen2.5-7B-Instruct-Turbo self-consistency | 92.0 | 100.0 | 99.0 | 95.0 | 93.0
+  Qwen3-235B-A22B-Instruct-2507-tput cot | 93.0 | 100.0 | 98.0 | 98.0 | 97.0
+  Qwen3-235B-A22B-Instruct-2507-tput self-consistency | 93.0 | 100.0 | 99.0 | 98.0 | 97.0
+
+  [Table 3] Commonsense reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | CSQA | StrategyQA | ARC-e | ARC-c
+  --- | --- | --- | --- | ---
+  Meta-Llama-3.1-8B-Instruct-Turbo cot | 75.0 | 77.0 | 87.0 | 89.0
+  Meta-Llama-3.1-8B-Instruct-Turbo self-consistency | 79.0 | 76.0 | 90.0 | 89.0
+  moonshotai-Kimi-K2.5 cot | 100.0 | 100.0 | 100.0 | 100.0
+  moonshotai-Kimi-K2.5 self-consistency | 85.6 | 91.9 | 97.3 | 96.4
+  Qwen2.5-7B-Instruct-Turbo cot | 87.0 | 75.0 | 94.0 | 89.9
+  Qwen2.5-7B-Instruct-Turbo self-consistency | 85.0 | 77.0 | 95.0 | 88.0
+  Qwen3-235B-A22B-Instruct-2507-tput cot | 89.0 | 83.0 | 96.0 | 96.0
+  Qwen3-235B-A22B-Instruct-2507-tput self-consistency | 89.0 | 84.0 | 97.0 | 96.0
+
+======================================================================

@@ -1,0 +1,35 @@
+
+======================================================================
+  Results summary (model=meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, total_planned=1100, method=cot)
+======================================================================
+  Subset               Planned  Run      Correct  Accuracy
+----------------------------------------------------------------------
+  gsm8k                100    100    84     84.00%
+  svamp                100    100    90     90.00%
+  multiarith           100    100    100    100.00%
+  addsub               100    100    77     77.00%
+  singleop             100    100    100    100.00%
+  singleq              100    100    94     94.00%
+  asdiv                100    100    98     98.00%
+  commonsense_qa       100    100    75     75.00%
+  strategyqa           100    100    77     77.00%
+  arc_challenge        100    100    89     89.00%
+  arc_easy             100    100    87     87.00%
+----------------------------------------------------------------------
+  (Total)              1100     1100     971      88.27%
+======================================================================
+
+  [Paper-style Table 2] Arithmetic reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | AddSub | MultiArith | ASDiv | SVAMP | GSM8K
+  --- | --- | --- | --- | --- | ---
+  Meta-Llama-3.1-8B-Instruct-Turbo cot | 77.0 | 100.0 | 98.0 | 90.0 | 84.0
+
+  [Paper-style Table 3] Commonsense reasoning (subsets as columns)
+----------------------------------------------------------------------
+  Method | CSQA | StrategyQA | ARC-e | ARC-c
+  --- | --- | --- | --- | ---
+  Meta-Llama-3.1-8B-Instruct-Turbo cot | 75.0 | 77.0 | 87.0 | 89.0
+
+======================================================================
+  Run directory: results\runs\together_meta-llama-Meta-Llama-3.1-8B-Instruct-Turbo_n9_m1100

@@ -1,0 +1,17 @@
+{
+  "total": 36,
+  "min_per_dataset": 3,
+  "per_dataset": {
+    "gsm8k": 3,
+    "svamp": 3,
+    "multiarith": 3,
+    "addsub": 3,
+    "singleop": 3,
+    "singleq": 3,
+    "asdiv": 4,
+    "commonsense_qa": 3,
+    "strategyqa": 3,
+    "arc_challenge": 3,
+    "arc_easy": 5
+  }
+}

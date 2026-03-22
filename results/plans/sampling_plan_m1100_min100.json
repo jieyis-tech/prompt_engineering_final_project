@@ -1,0 +1,17 @@
+{
+  "total": 1100,
+  "min_per_dataset": 100,
+  "per_dataset": {
+    "gsm8k": 100,
+    "svamp": 100,
+    "multiarith": 100,
+    "addsub": 100,
+    "singleop": 100,
+    "singleq": 100,
+    "asdiv": 100,
+    "commonsense_qa": 100,
+    "strategyqa": 100,
+    "arc_challenge": 100,
+    "arc_easy": 100
+  }
+}
